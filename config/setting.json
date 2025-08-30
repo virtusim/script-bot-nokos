@@ -1,0 +1,9 @@
+{
+  "apikey": "",
+  "baseUrl": "https://virtusim.com/api/v2",
+  "owner_phone_number": "",
+  "is_need_whitelist": false,
+  "whitelist_phone_number_user": [
+    ""
+  ]
+}
